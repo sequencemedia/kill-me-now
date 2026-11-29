@@ -1,6 +1,6 @@
 {
   "name": "kill-me-now",
-  "version": "0.0.192",
+  "version": "0.0.193",
   "main": "./index.mjs",
   "type": "module",
   "author": {

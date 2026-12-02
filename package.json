@@ -27,7 +27,7 @@
     "@types/debug": "^4.1.13",
     "@types/node": "^26.6.11",
     "eslint": "10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "husky": "^9.1.7"
   }
 }

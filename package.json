@@ -22,8 +22,8 @@
     "@sequencemedia/lsof": "^0.0.153"
   },
   "devDependencies": {
-    "@sequencemedia/eslint-config-standard": "0.4.13",
-    "@sequencemedia/eslint-config-typescript": "0.2.29",
+    "@sequencemedia/eslint-config-standard": "0.4.14",
+    "@sequencemedia/eslint-config-typescript": "0.2.30",
     "@types/debug": "^4.1.13",
     "@types/node": "^26.6.12",
     "eslint": "10.17.0",
